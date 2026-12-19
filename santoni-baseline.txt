@@ -1,0 +1,1346 @@
+REDMI 4 (SANTONI) - BASELINE REPORT
+Date: 2026-12-19 15:42:41
+
+========== DEVICE IDENTITY ==========
+Redmi 4
+santoni
+7.1.2
+
+
+========== BACKGROUND PROCESSES / CPU ==========
+User 1%, System 5%, IOW 0%, IRQ 0%
+User 4 + Nice 0 + Sys 13 + Idle 237 + IOW 0 + IRQ 0 + SIRQ 1 = 255
+
+  PID USER     PR  NI CPU% S  #THR     VSS     RSS PCY Name
+ 6458 shell    20   0   6% R     1   9104K   1904K  fg top
+    2 root     20   0   0% S     1      0K      0K  fg kthreadd
+    3 root     20   0   0% S     1      0K      0K  fg ksoftirqd/0
+    5 root      0 -20   0% S     1      0K      0K  fg kworker/0:0H
+    6 root     20   0   0% D     1      0K      0K  fg kworker/u16:0
+    7 root     20   0   0% S     1      0K      0K  fg rcu_preempt
+    8 root     20   0   0% S     1      0K      0K  fg rcu_sched
+    9 root     20   0   0% S     1      0K      0K  fg rcu_bh
+   10 root     20   0   0% S     1      0K      0K  fg rcuop/0
+   11 root     20   0   0% S     1      0K      0K  fg rcuos/0
+   12 root     20   0   0% S     1      0K      0K  fg rcuob/0
+   13 root     -2   0   0% S     1      0K      0K  fg rcuc/0
+   14 root     -2   0   0% S     1      0K      0K  fg rcub/0
+   15 root     RT   0   0% S     1      0K      0K  fg migration/0
+   16 root     RT   0   0% S     1      0K      0K  fg migration/1
+   17 root     -2   0   0% S     1      0K      0K  fg rcuc/1
+   18 root     20   0   0% S     1      0K      0K  fg ksoftirqd/1
+   20 root      0 -20   0% S     1      0K      0K  fg kworker/1:0H
+   21 root     20   0   0% S     1      0K      0K  fg rcuop/1
+   22 root     20   0   0% S     1      0K      0K  fg rcuos/1
+   23 root     20   0   0% S     1      0K      0K  fg rcuob/1
+   24 root     RT   0   0% R     1      0K      0K  fg migration/2
+   25 root     -2   0   0% R     1      0K      0K  fg rcuc/2
+   26 root     20   0   0% R     1      0K      0K  fg ksoftirqd/2
+   28 root      0 -20   0% S     1      0K      0K  fg kworker/2:0H
+   29 root     20   0   0% S     1      0K      0K  fg rcuop/2
+   30 root     20   0   0% S     1      0K      0K  fg rcuos/2
+   31 root     20   0   0% S     1      0K      0K  fg rcuob/2
+   32 root     RT   0   0% R     1      0K      0K  fg migration/3
+   33 root     -2   0   0% R     1      0K      0K  fg rcuc/3
+   34 root     20   0   0% R     1      0K      0K  fg ksoftirqd/3
+   36 root      0 -20   0% S     1      0K      0K  fg kworker/3:0H
+   37 root     20   0   0% S     1      0K      0K  fg rcuop/3
+   38 root     20   0   0% S     1      0K      0K  fg rcuos/3
+   39 root     20   0   0% S     1      0K      0K  fg rcuob/3
+   40 root     RT   0   0% S     1      0K      0K  fg migration/4
+   41 root     -2   0   0% S     1      0K      0K  fg rcuc/4
+   42 root     20   0   0% S     1      0K      0K  fg ksoftirqd/4
+   44 root      0 -20   0% S     1      0K      0K  fg kworker/4:0H
+   45 root     20   0   0% S     1      0K      0K  fg rcuop/4
+   46 root     20   0   0% S     1      0K      0K  fg rcuos/4
+   47 root     20   0   0% S     1      0K      0K  fg rcuob/4
+   48 root     RT   0   0% S     1      0K      0K  fg migration/5
+   49 root     -2   0   0% S     1      0K      0K  fg rcuc/5
+   50 root     20   0   0% S     1      0K      0K  fg ksoftirqd/5
+   52 root      0 -20   0% S     1      0K      0K  fg kworker/5:0H
+   53 root     20   0   0% S     1      0K      0K  fg rcuop/5
+   54 root     20   0   0% S     1      0K      0K  fg rcuos/5
+   55 root     20   0   0% S     1      0K      0K  fg rcuob/5
+   56 root     RT   0   0% S     1      0K      0K  fg migration/6
+   57 root     -2   0   0% S     1      0K      0K  fg rcuc/6
+   58 root     20   0   0% S     1      0K      0K  fg ksoftirqd/6
+   60 root      0 -20   0% S     1      0K      0K  fg kworker/6:0H
+   61 root     20   0   0% S     1      0K      0K  fg rcuop/6
+   62 root     20   0   0% S     1      0K      0K  fg rcuos/6
+   63 root     20   0   0% S     1      0K      0K  fg rcuob/6
+   64 root     RT   0   0% S     1      0K      0K  fg migration/7
+   65 root     -2   0   0% S     1      0K      0K  fg rcuc/7
+   66 root     20   0   0% S     1      0K      0K  fg ksoftirqd/7
+   68 root      0 -20   0% S     1      0K      0K  fg kworker/7:0H
+   69 root     20   0   0% S     1      0K      0K  fg rcuop/7
+   70 root     20   0   0% S     1      0K      0K  fg rcuos/7
+   71 root     20   0   0% S     1      0K      0K  fg rcuob/7
+   72 root      0 -20   0% S     1      0K      0K  fg khelper
+   73 root      0 -20   0% S     1      0K      0K  fg netns
+   74 root      0 -20   0% S     1      0K      0K  fg perf
+   75 root      0 -20   0% S     1      0K      0K  fg smd_channel_clo
+   76 root     20   0   0% S     1      0K      0K  fg dsps_smd_trans_
+   77 root     20   0   0% S     1      0K      0K  fg lpass_smd_trans
+   78 root     20   0   0% S     1      0K      0K  fg mpss_smd_trans_
+   79 root     20   0   0% S     1      0K      0K  fg wcnss_smd_trans
+   80 root     20   0   0% S     1      0K      0K  fg rpm_smd_trans_g
+   81 root      0 -20   0% S     1      0K      0K  fg smsm_cb_wq
+   84 root     RT   0   0% S     1      0K      0K  fg msm_watchdog
+   85 root     RT   0   0% S     1      0K      0K  fg irq/268-cpr
+   86 root      0 -20   0% S     1      0K      0K  fg deferwq
+   88 root      0 -20   0% S     1      0K      0K  fg mpm
+  101 root      0 -20   0% S     1      0K      0K  fg writeback
+  102 root      0 -20   0% S     1      0K      0K  fg crypto
+  103 root      0 -20   0% S     1      0K      0K  fg bioset
+  104 root      0 -20   0% S     1      0K      0K  fg kblockd
+  105 root      0 -20   0% S     1      0K      0K  fg edac-poller
+  106 root     20   0   0% S     1      0K      0K  fg system
+  107 root      0 -20   0% S     1      0K      0K  fg ipa_power_mgmt
+  108 root      0 -20   0% S     1      0K      0K  fg sps_ipa_power_m
+  109 root      0 -20   0% S     1      0K      0K  fg kworker/u17:0
+  110 root      0 -20   0% S     1      0K      0K  fg ipawq14
+  111 root      0 -20   0% S     1      0K      0K  fg iparepwq14
+  112 root      0 -20   0% S     1      0K      0K  fg kworker/u17:1
+  113 root      0 -20   0% S     1      0K      0K  fg ipawq47
+  114 root      0 -20   0% S     1      0K      0K  fg iparepwq47
+  115 root      0 -20   0% S     1      0K      0K  fg ipawq13
+  116 root      0 -20   0% S     1      0K      0K  fg iparepwq13
+  117 root      0 -20   0% S     1      0K      0K  fg ipa_rm_wq
+  118 root      0 -20   0% S     1      0K      0K  fg ipa_interrupt_w
+  119 root      0 -20   0% S     1      0K      0K  fg ipa_holb_wq
+  120 root     RT   0   0% S     1      0K      0K  fg irq/147-msm_iom
+  121 root     RT   0   0% S     1      0K      0K  fg irq/283-msm_iom
+  122 root     RT   0   0% S     1      0K      0K  fg irq/284-msm_iom
+  123 root     RT   0   0% S     1      0K      0K  fg irq/285-msm_iom
+  124 root     RT   0   0% S     1      0K      0K  fg irq/286-msm_iom
+  125 root     RT   0   0% S     1      0K      0K  fg irq/287-msm_iom
+  126 root     RT   0   0% S     1      0K      0K  fg irq/288-msm_iom
+  127 root     RT   0   0% S     1      0K      0K  fg irq/289-msm_iom
+  128 root     RT   0   0% S     1      0K      0K  fg irq/290-msm_iom
+  129 root     RT   0   0% S     1      0K      0K  fg irq/291-msm_iom
+  130 root     RT   0   0% S     1      0K      0K  fg irq/292-msm_iom
+  131 root     RT   0   0% S     1      0K      0K  fg irq/293-msm_iom
+  132 root     RT   0   0% S     1      0K      0K  fg irq/294-msm_iom
+  133 root     RT   0   0% S     1      0K      0K  fg irq/295-msm_iom
+  134 root     RT   0   0% S     1      0K      0K  fg irq/296-msm_iom
+  135 root     RT   0   0% S     1      0K      0K  fg irq/297-msm_iom
+  136 root     RT   0   0% S     1      0K      0K  fg irq/298-msm_iom
+  137 root     RT   0   0% S     1      0K      0K  fg irq/299-msm_iom
+  138 root     RT   0   0% S     1      0K      0K  fg irq/300-msm_iom
+  139 root     RT   0   0% S     1      0K      0K  fg irq/301-msm_iom
+  140 root     RT   0   0% S     1      0K      0K  fg irq/302-msm_iom
+  141 root     RT   0   0% S     1      0K      0K  fg irq/303-msm_iom
+  142 root     RT   0   0% S     1      0K      0K  fg irq/142-arm-smm
+  143 root      0 -20   0% S     1      0K      0K  fg devfreq_wq
+  144 root      0 -20   0% S     1      0K      0K  fg governor_msm_ad
+  146 root      0 -20   0% S     1      0K      0K  fg cfg80211
+  147 root     RT   0   0% S     1      0K      0K  fg irq/261-bcl_vba
+  148 root     RT   0   0% S     1      0K      0K  fg irq/260-bcl_iba
+  149 root     20   0   0% S     1      0K      0K  fg rtmm_pool
+  150 root     20   0   0% S     1      0K      0K  fg rtmm_reclaim
+  173 root      0 -20   0% S     1      0K      0K  fg power_off_alarm
+  174 root     20   0   0% S     1      0K      0K  fg kswapd0
+  175 root     20   0   0% S     1      0K      0K  fg fsnotify_mark
+  176 root     20   0   0% S     1      0K      0K  fg ecryptfs-kthrea
+  177 root      0 -20   0% S     1      0K      0K  fg cifsiod
+  199 root      0 -20   0% S     1      0K      0K  fg rot_workq_0
+  200 root     RT   0   0% D     1      0K      0K  fg mdss_dsi_event
+  201 root      0 -20   0% S     1      0K      0K  fg mdss_dsi_dba
+  202 root      0 -20   0% S     1      0K      0K  fg glink_ssr_wq
+  203 root      0 -20   0% S     1      0K      0K  fg glink_lbsrv
+  204 root      0 -20   0% S     1      0K      0K  fg apr_driver
+  205 root      0 -20   0% S     1      0K      0K  fg mem_share_svc
+  206 root      0 -20   0% S     1      0K      0K  fg qmi_hndl0000000
+  207 root      0 -20   0% S     1      0K      0K  fg msm_ipc_router
+  208 root     20   0   0% S     1      0K      0K  fg hwrng
+  210 root      0 -20   0% S     1      0K      0K  fg diag_real_time_
+  211 root      0 -20   0% S     1      0K      0K  fg diag_wq
+  212 root      0 -20   0% S     1      0K      0K  fg DIAG_USB_diag
+  213 root      0 -20   0% S     1      0K      0K  fg diag_cntl_wq
+  214 root      0 -20   0% S     1      0K      0K  fg diag_dci_wq
+  215 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_MODEM_
+  216 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_MODEM_
+  217 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_MODEM_
+  218 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_MODEM_
+  219 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_MODEM_
+  220 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_LPASS_
+  221 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_LPASS_
+  222 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_LPASS_
+  223 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_LPASS_
+  224 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_LPASS_
+  225 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_WCNSS_
+  226 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_WCNSS_
+  227 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_WCNSS_
+  228 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_WCNSS_
+  229 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_WCNSS_
+  230 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_SENSOR
+  231 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_SENSOR
+  232 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_SENSOR
+  233 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_SENSOR
+  234 root      0 -20   0% S     1      0K      0K  fg DIAG_SMD_SENSOR
+  235 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKMODEM_
+  236 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKMODEM_
+  237 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKMODEM_
+  238 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKMODEM_
+  239 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKMODEM_
+  240 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKLPASS_
+  241 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKLPASS_
+  242 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKLPASS_
+  243 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKLPASS_
+  244 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKLPASS_
+  245 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKWCNSS_
+  246 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKWCNSS_
+  247 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKWCNSS_
+  248 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKWCNSS_
+  249 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKWCNSS_
+  250 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKSENSOR
+  251 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKSENSOR
+  252 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKSENSOR
+  253 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKSENSOR
+  254 root      0 -20   0% S     1      0K      0K  fg DIAG_SOCKSENSOR
+  255 root      0 -20   0% S     1      0K      0K  fg DIAG_CNTL_SOCKE
+  256 root      0 -20   0% S     1      0K      0K  fg kgsl-workqueue
+  257 root      0 -20   0% S     1      0K      0K  fg kgsl-mementry
+  258 root      0 -20   0% S     1      0K      0K  fg kgsl-events
+  259 root      0 -20   0% S     1      0K      0K  fg kgsl_devfreq_wq
+  260 root      0 -20   0% S     1      0K      0K  fg qcrypto_seq_res
+  281 root      0 -20   0% S     1      0K      0K  fg usbnet
+  282 root      0 -20   0% S     1      0K      0K  fg sharedmem_qmi_w
+  283 root      0 -20   0% S     1      0K      0K  fg qmi_hndl0000000
+  284 root      0 -20   0% S     1      0K      0K  fg k_gserial
+  285 root      0 -20   0% S     1      0K      0K  fg k_ipa_usb
+  286 root      0 -20   0% S     1      0K      0K  fg uether
+  287 root      0 -20   0% S     1      0K      0K  fg k_gbridge
+  288 root     RT   0   0% S     1      0K      0K  fg irq/72-ft5x06_7
+    1 root     20   0   0% S     1  15052K   1140K  fg /init
+  290 root      0 -20   0% S     1      0K      0K  fg pm_workerq_venu
+  291 root      0 -20   0% S     1      0K      0K  fg msm_cci_wq
+  292 root      0 -20   0% S     1      0K      0K  fg msm_cci_wq
+  296 root      0 -20   0% S     1      0K      0K  fg msm_cpp_workque
+  298 root     RT   0   0% S     1      0K      0K  fg irq/250-soft-co
+  299 root     RT   0   0% S     1      0K      0K  fg irq/251-soft-ho
+  300 root     RT   0   0% S     1      0K      0K  fg irq/256-batt-mi
+  302 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  303 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  304 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  305 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  306 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  307 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  308 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  309 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  310 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  311 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  312 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  313 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  314 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  315 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  316 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  317 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  318 root     RT   0   0% S     1      0K      0K  fg irq/158-tsens_i
+  319 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  320 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  321 root      0 -20   0% S     1      0K      0K  fg dm_bufio_cache
+  322 root     RT   0   0% S     1      0K      0K  fg cfinteractive
+  323 root     RT   0   0% S     1      0K      0K  fg irq/183-7824900
+  324 root     RT   0   0% S     1      0K      0K  fg irq/182-mmc0
+  325 root     RT   0   0% S     1      0K      0K  fg irq/185-7864900
+  326 root     RT   0   0% S     1      0K      0K  fg irq/184-mmc1
+  327 root     -2   0   0% D     1      0K      0K  fg mmc-cmdqd/0
+  328 root     20   0   0% S     1      0K      0K  fg mmcqd/0rpmb
+  329 root     RT   0   0% S     1      0K      0K  fg irq/74-7864900.
+  330 root     RT   0   0% S     1      0K      0K  fg irq/262-qpnp_wl
+  331 root      0 -20   0% S     1      0K      0K  fg binder
+  332 root     20   0   0% S     1      0K      0K  fg kmemsw_chkd
+  333 root     RT   0   0% S     1      0K      0K  fg irq/263-qpnp_sc
+  334 root     RT   0   0% S     1      0K      0K  fg irq/151-spdm_bw
+  336 root      0 -20   0% S     1      0K      0K  fg ipv6_addrconf
+  338 root     20   0   0% S     1      0K      0K  fg kworker/u16:5
+  340 root     RT   0   0% S     1      0K      0K  fg irq/466-adsp
+  341 root      0 -20   0% S     1      0K      0K  fg sysmon_wq
+  342 root      0 -20   0% S     1      0K      0K  fg qmi_svc_event_w
+  343 root     RT   0   0% S     1      0K      0K  fg irq/498-wcnss
+  344 root     RT   0   0% S     1      0K      0K  fg irq/434-modem
+  346 root     20   0   0% S     1      0K      0K  fg therm_core:noti
+  347 root     RT   0   0% S     1      0K      0K  fg irq/212-chg-err
+  348 root     RT   0   0% S     1      0K      0K  fg irq/218-chg-tap
+  349 root     RT   0   0% S     1      0K      0K  fg irq/219-chg-tcc
+  350 root     RT   0   0% S     1      0K      0K  fg irq/217-chg-rec
+  351 root     RT   0   0% S     1      0K      0K  fg irq/216-chg-p2f
+  352 root     RT   0   0% S     1      0K      0K  fg irq/222-usbid-c
+  353 root     RT   0   0% S     1      0K      0K  fg irq/221-otg-oc
+  354 root     RT   0   0% S     1      0K      0K  fg irq/220-otg-fai
+  355 root     RT   0   0% S     1      0K      0K  fg irq/223-batt-ho
+  356 root     RT   0   0% S     1      0K      0K  fg irq/224-batt-wa
+  357 root     RT   0   0% S     1      0K      0K  fg irq/226-batt-co
+  358 root     RT   0   0% S     1      0K      0K  fg irq/225-batt-co
+  359 root     RT   0   0% S     1      0K      0K  fg irq/229-batt-mi
+  360 root     RT   0   0% S     1      0K      0K  fg irq/228-batt-lo
+  361 root     RT   0   0% S     1      0K      0K  fg irq/231-usbin-u
+  362 root     RT   0   0% S     1      0K      0K  fg irq/232-usbin-o
+  363 root     RT   0   0% S     1      0K      0K  fg irq/233-usbin-s
+  364 root     RT   0   0% S     1      0K      0K  fg irq/234-aicl-do
+  365 root     RT   0   0% S     1      0K      0K  fg irq/235-dcin-uv
+  366 root     RT   0   0% S     1      0K      0K  fg irq/237-power-o
+  367 root     RT   0   0% S     1      0K      0K  fg irq/238-temp-sh
+  368 root     RT   0   0% S     1      0K      0K  fg irq/239-wdog-ti
+  369 root     RT   0   0% S     1      0K      0K  fg core_ctl/0
+  370 root     RT   0   0% S     1      0K      0K  fg core_ctl/4
+  383 root      0 -20   0% S     1      0K      0K  fg rq_stats
+  384 root      0 -20   0% S     1      0K      0K  fg usb_bam_wq
+  386 root     20   0   0% S     1      0K      0K  fg msm_perf:events
+  387 root      0 -20   0% S     1      0K      0K  fg FILE_FREE
+  388 root      0 -20   0% S     1      0K      0K  fg k_bam_data
+  389 root      0 -20   0% S     1      0K      0K  fg f_mtp
+  390 root      0 -20   0% S     1      0K      0K  fg ipa_A7_svc
+  391 root      0 -20   0% S     1      0K      0K  fg qmi_hndl0000000
+  392 root      0 -20   0% S     1      0K      0K  fg clnt_req
+  393 root      0 -20   0% S     1      0K      0K  fg clnt_resp
+  394 root      0 -20   0% S     1      0K      0K  fg clnt_req
+  395 root      0 -20   0% S     1      0K      0K  fg kworker/0:1H
+  399 root     20   0   0% S     1   6152K    692K  fg /sbin/ueventd
+  401 root      0 -20   0% S     1      0K      0K  fg kworker/4:1H
+  402 root      0 -20   0% S     1      0K      0K  fg kworker/6:1H
+  403 root     20   0   0% S     1      0K      0K  fg jbd2/mmcblk0p24
+  404 root      0 -20   0% S     1      0K      0K  fg ext4-rsv-conver
+  406 root      0 -20   0% S     1      0K      0K  fg kworker/5:1H
+  407 root      0 -20   0% S     1      0K      0K  fg kworker/7:1H
+  410 root     20   0   0% S     1      0K      0K  fg jbd2/mmcblk0p48
+  411 root      0 -20   0% S     1      0K      0K  fg ext4-rsv-conver
+  412 root     20   0   0% S     1      0K      0K  fg jbd2/mmcblk0p25
+  413 root      0 -20   0% S     1      0K      0K  fg ext4-rsv-conver
+  414 root     20   0   0% S     1      0K      0K  fg jbd2/mmcblk0p26
+  415 root      0 -20   0% S     1      0K      0K  fg ext4-rsv-conver
+  416 root     20   0   0% S     1      0K      0K  fg jbd2/mmcblk0p12
+  417 root      0 -20   0% S     1      0K      0K  fg ext4-rsv-conver
+  418 logd     30  10   0% S    10  26220K   9248K unk /system/bin/logd
+  423 root     20   0   0% S     1      0K      0K  fg kauditd
+  426 root     20   0   0% S     1   5344K    260K unk /system/bin/debuggerd
+  427 root     20   0   0% S     1  10164K    776K unk /system/bin/debuggerd64
+  428 root     20   0   0% S     4  49056K   1456K  fg /system/bin/vold
+  430 root     20   0   0% S     1   9888K      4K unk debuggerd64:signaller
+  431 root     20   0   0% S     1   5088K      4K unk debuggerd:signaller
+  439 root     20   0   0% S     4  18008K   1840K  fg magiskd
+  442 root     20   0   0% S     5  14580K    848K  fg /system/vendor/bin/perfd
+  458 root      0 -20   0% S     1      0K      0K  fg IPCRTR
+  459 root      0 -20   0% S     1      0K      0K  fg adsp_IPCRTR
+  466 root     RT   0   0% S     1      0K      0K  fg irq/194-mbhc sw
+  467 root     RT   0   0% S     1      0K      0K  fg irq/192-Button 
+  468 root     RT   0   0% S     1      0K      0K  fg irq/191-Button 
+  469 root     RT   0   0% S     1      0K      0K  fg irq/190-Elect I
+  470 root     RT   0   0% S     1      0K      0K  fg irq/193-Elect R
+  471 root     RT   0   0% S     1      0K      0K  fg irq/197-HPH_L O
+  472 root     RT   0   0% S     1      0K      0K  fg irq/196-HPH_R O
+  476 root      0 -20   0% S     1      0K      0K  fg qmi_hndl0000000
+  510 root     20   0   0% S     1   6412K    416K  fg /sbin/healthd
+  513 nobody   20   0   0% S     5  14632K    920K  fg /system/bin/rmt_storage
+  514 rfs      20   0   0% S     1   9032K    692K  fg /system/bin/tftp_server
+  518 system   20   0   0% S     3  12520K    820K  fg /system/vendor/bin/esepmdaemon
+  520 system   20   0   0% S     1  11784K    832K  fg /system/bin/qseecomd
+  521 system   20   0   0% S     5  16400K    832K  fg /system/bin/pm-service
+  523 root     -2   0   0% S     1   8920K   1048K unk /system/bin/lmkd
+  524 system   20   0   0% S     1   9424K   1076K unk /system/bin/servicemanager
+  525 system   -2  -8   0% S    12  87128K   9032K unk /system/bin/surfaceflinger
+  532 system   20   0   0% S     4  13572K    796K  fg /system/bin/pm-proxy
+  563 system   20   0   0% S    10  21800K    604K  fg /system/bin/qseecomd
+  583 sensors  20   0   0% S     7  17108K    868K  fg /system/bin/sensors.qcom
+  618 root     RT   0   0% S     1      0K      0K  fg irq/143-arm-smm
+  637 system   20   0   0% S     1  13852K   1104K  fg /system/bin/fingerprintd
+  641 root      0 -20   0% S     1      0K      0K  fg IPCRTR
+  642 root      0 -20   0% S     1      0K      0K  fg modem_IPCRTR
+  646 root      0 -20   0% S     1      0K      0K  fg qmi_hndl0000000
+  655 root      0 -20   0% S     1      0K      0K  fg qmi_hndl0000000
+  659 root      0 -20   0% S     1      0K      0K  fg kdmflush
+  660 root      0 -20   0% S     1      0K      0K  fg bioset
+  665 root     20   0   0% S     1      0K      0K  fg jbd2/dm-0-8
+  666 root      0 -20   0% S     1      0K      0K  fg ext4-rsv-conver
+  731 system   20   0   0% S     4  70836K   2664K  fg /system/bin/cnd
+  734 system   20   0   0% S     6  16172K    748K  fg /system/bin/time_daemon
+  735 root      0 -20   0% S    44  62096K    888K  fg /system/vendor/bin/thermal-engine
+  736 system   20   0   0% S     2  11892K    788K  fg /system/bin/wcnss_service
+  738 media    20   0   0% S     3   9944K    596K  fg /system/bin/adsprpcd
+  739 system   20   0   0% S     1   8628K    828K  fg /system/bin/hvdcp_opti
+  741 root     20   0   0% S     5 1416092K  30200K  fg zygote
+  743 system   20   0   0% S     3  64060K   1800K  fg /system/xbin/shelld
+  744 root     20   0   0% S     2   8836K    660K  fg /bin/otad
+  745 root     20   0   0% S     3  12264K   1016K  fg /system/bin/fdpp
+  746 root     20   0   0% S     2  11716K    668K  fg /system/xbin/mqsasd
+  751 drm      20   0   0% S     6  21984K    676K  fg /system/bin/drmserver
+  752 root     20   0   0% S     1   9804K   1132K  fg /system/bin/installd
+  753 keystore 20   0   0% S     1  12876K   2136K  fg /system/bin/keystore
+  754 mediacod 20   0   0% S     4  27872K    380K  fg media.codec
+  755 media    20   0   0% S     4  19868K   1252K  fg /system/bin/mediadrmserver
+  757 mediaex  20   0   0% S     6  51348K   1520K  fg media.extractor
+  760 radio    20   0   0% S    51  99900K   4676K  fg /system/bin/rild
+  761 root     20   0   0% S     1  13040K    888K  fg /system/bin/dpmd
+  762 system   20   0   0% S     3  12824K   1028K  fg /system/bin/cnss-daemon
+  763 gps      20   0   0% S     2   9800K    912K  fg /system/bin/loc_launcher
+  769 system   20   0   0% S     2  63044K   1476K  fg /system/vendor/bin/qseeproxydaemon
+  770 camera   20   0   0% S    48 153376K    292K  fg /system/bin/mm-qcamera-daemon
+  771 system   20   0   0% S     3  26868K    868K  fg /system/bin/audiod
+  772 system   20   0   0% S    10  22240K    888K  fg /system/vendor/bin/mdtpd
+  773 root     20   0   0% S     2  63076K   1724K  fg /system/bin/mtd
+  774 root     20   0   0% S     2  44756K    184K  fg /system/bin/vsimd
+  775 root     20   0   0% S     2  63012K   1680K  fg /system/bin/mlipayd
+  777 system   20   0   0% S     1  12536K    876K unk /system/bin/gatekeeperd
+  829 system   20   0   0% S     3  16412K   1052K  fg /system/bin/dpmd
+  865 root     RT   0   0% S     1      0K      0K  fg msm_thermal:hot
+  867 root     RT   0   0% S     1      0K      0K  fg msm_thermal:fre
+  870 root     20   0   0% S     1      0K      0K  fg msm_thermal:the
+  872 nobody   20   0   0% S     1   8880K    968K  fg /system/bin/msm_irqbalance
+  876 system   20   0   0% S     3  12940K    784K  fg /system/bin/imsqmidaemon
+  878 root      0 -20   0% S     1      0K      0K  fg kworker/2:1H
+  893 system   20   0   0% S     1  10108K    708K  fg /system/bin/ipacm-diag
+  894 system   20   0   0% S    13  26636K    948K  fg /system/bin/imsdatadaemon
+  903 net_admi 20   0   0% S     4  14256K    768K  fg /system/bin/ipacm
+  907 system   20   0   0% S     4  74420K   1756K  fg /system/bin/ims_rtp_daemon
+  908 system   20   0   0% S     2  70772K   1412K  fg /system/bin/imscmservice
+  916 radio    20   0   0% S    43  90480K   2536K  fg /system/bin/rild
+  921 radio    20   0   0% S     4  15576K    776K  fg /system/vendor/bin/qti
+  927 radio    20   0   0% S    41  58944K   1148K  fg /system/bin/netmgrd
+  945 root      0 -20   0% S     1      0K      0K  fg IPCRTR
+  964 root      0 -20   0% S     1      0K      0K  fg wcnss_IPCRTR
+ 1265 gps      20   0   0% S     6  17048K   1248K  fg lowi-server
+ 1266 gps      20   0   0% S    10  30012K    896K  fg slim_daemon
+ 1405 root      0 -20   0% S     1      0K      0K  fg ipawq48
+ 1406 root      0 -20   0% S     1      0K      0K  fg iparepwq48
+ 1615 root      0 -20   0% S     1      0K      0K  fg kworker/3:1H
+ 1628 root      0 -20   0% S     1      0K      0K  fg kworker/1:1H
+ 1773 shell    20   0   0% S     5  16640K    780K  fg /sbin/adbd
+ 1787 root     RT   0   0% S     1      0K      0K  fg irq/16-soc:fpc1
+ 2228 u0_a113  20   0   0% S    31 2069340K  99368K  bg com.google.android.apps.photos
+ 2342 root     20   0   0% S     1      0K      0K  fg kworker/0:2
+ 2346 root     20   0   0% S     1      0K      0K  fg kworker/5:0
+ 2427 system   20   0   0% S     6  28132K   1348K  fg /system/bin/mcd
+ 2456 root     RT   0   0% S     1      0K      0K  fg irq/165-408000.
+ 2531 system   20   0   0% S    15 1601900K  52276K  bg com.android.settings
+ 2552 system   20   0   0% S    16 1602972K  53376K  bg com.android.settings:remote
+ 2624 root     20   0   0% S     1      0K      0K  fg kworker/u16:2
+ 2646 root     20   0   0% S     1      0K      0K  fg kworker/4:1
+ 2695 u0_a110  20   0   0% S    39 2175020K 151000K  bg com.google.android.apps.maps
+ 2765 u0_a47   20   0   0% S    55 19008184K 163832K  bg com.google.android.googlequicksearchbox:search
+ 2879 root     20   0   0% S     1      0K      0K  fg kworker/6:1
+ 2947 radio    20   0   0% S    11 1534948K  36576K  bg com.miui.vsimcore
+ 3211 system   20   0   0% S    13 1534156K  39784K  bg com.android.keychain
+ 3267 root     20   0   0% S     1      0K      0K  fg kworker/0:0
+ 3853 root     20   0   0% S     1      0K      0K  fg kworker/1:2
+ 3854 root     20   0   0% S     1      0K      0K  fg kworker/3:0
+ 3871 root     20   0   0% S     1      0K      0K  fg kworker/2:0
+ 4512 root     20   0   0% S     1      0K      0K  fg kworker/5:1
+ 4517 root     20   0   0% S     1      0K      0K  fg kworker/7:0
+ 4525 root     20   0   0% S     1      0K      0K  fg kworker/6:2
+ 4550 root     20   0   0% S     1      0K      0K  fg kworker/4:2
+ 4876 u0_a77   20   0   0% S    73 1844616K 124464K  bg com.google.android.apps.docs
+ 4896 root     20   0   0% S     1      0K      0K  fg kworker/7:1
+ 4943 u0_a15   20   0   0% S    14 1539984K  43520K  bg com.google.process.gapps
+ 5004 u0_a10   20   0   0% S    12 1533012K  37360K  bg com.android.defcontainer
+ 5064 root     20   0   0% S     1      0K      0K  fg kworker/5:2
+ 5510 root     20   0   0% S     1      0K      0K  fg kworker/4:0
+ 5511 root     20   0   0% S     1      0K      0K  fg kworker/6:0
+ 5513 root     20   0   0% S     1      0K      0K  fg kworker/2:1
+ 5514 root     20   0   0% S     1      0K      0K  fg kworker/1:1
+ 5515 root     20   0   0% S     1      0K      0K  fg kworker/u16:3
+ 5566 system   20   0   0% S    11 1537548K  44372K  bg com.android.server.telecom:ui
+ 5573 u0_a21   20   0   0% S    15 1570192K  79956K  bg com.android.incallui
+ 5617 system   20   0   0% S    11 1531868K  35356K  bg com.qualcomm.qti.RIDL
+ 5653 root     20   0   0% S     1      0K      0K  fg kworker/3:1
+ 5662 root     20   0   0% S     1      0K      0K  fg kworker/7:3
+ 5677 root     20   0   0% S     1      0K      0K  fg kworker/5:3
+ 5711 root     20   0   0% S     1      0K      0K  fg kworker/7:4
+ 5725 root     20   0   0% S     1      0K      0K  fg kworker/7:5
+ 5745 root     20   0   0% S     1      0K      0K  fg kworker/6:3
+ 5783 root     20   0   0% S     1      0K      0K  fg kworker/u16:7
+ 5831 u0_a5    20   0   0% S    12 1534052K  42284K  bg com.android.cellbroadcastreceiver
+ 5890 root     20   0   0% S     1      0K      0K  fg kworker/7:6
+ 5931 root     20   0   0% S     1      0K      0K  fg kworker/6:4
+ 5932 root     20   0   0% S     1      0K      0K  fg kworker/6:5
+ 5993 root     20   0   0% S     1      0K      0K  fg kworker/7:7
+ 6049 root     20   0   0% S     1      0K      0K  fg kworker/4:3
+ 6201 root     20   0   0% S     1      0K      0K  fg kworker/4:4
+ 6202 root     20   0   0% S     1      0K      0K  fg kworker/4:5
+ 6277 root     20   0   0% S     1      0K      0K  fg kworker/5:4
+ 6292 root     20   0   0% S     1      0K      0K  fg kworker/5:5
+10540 root     20   0   0% S     5 1852504K  51068K  fg zygote64
+10541 audioser 20   0   0% S    21  82236K   8700K  fg /system/bin/audioserver
+10542 camerase 20   0   0% S    10 212740K    720K  fg /system/bin/cameraserver
+10543 root     20   0   0% S    23  37424K   2344K  fg /system/bin/netd
+10545 system   20   0   0% S     1  63312K   1496K  fg /system/vendor/bin/mm-pp-dpps
+10546 media    20   0   0% S    12  51340K   1488K  fg /system/bin/mediaserver
+10768 system   10 -10   0% S   217 2367228K 343160K  ta system_server
+11024 u0_a90   20   0   0% S    50 1693352K  90736K  er com.google.android.inputmethod.latin
+11031 system   20   0   0% S    76 2129496K 121164K  fg com.android.systemui
+11145 media_rw 20   0   0% Z     1      0K      0K  fg sdcard
+11316 system   20   0   0% S    28 1554264K  43724K  fg .dataservices
+11322 radio    20   0   0% S    56 1637612K  81504K  fg com.android.phone
+11459 radio    20   0   0% S    15 1536444K  41528K  er com.qualcomm.qcrilmsgtunnel
+11689 u0_a16   20   0   0% S    12 1533200K  37588K  er com.google.android.ext.services
+11763 u0_a115  20   0   0% S    20 1619936K  57852K  fg com.xiaomi.xmsf
+11817 u0_a47   20   0   0% S    32 2175096K  47028K  er com.google.android.googlequicksearchbox:interactor
+11826 system   20   0   0% S    23 1547796K  53948K  fg com.miui.daemon
+11848 system   20   0   0% S    11 1531860K  33476K  fg com.fingerprints.serviceext
+11870 system   20   0   0% S    11 1531664K  32808K  fg com.mi.AutoTest
+11878 system   20   0   0% S    12 1532912K  33068K  fg com.quicinc.wbcserviceapp
+11896 system   20   0   0% S    13 1534316K  36004K  fg com.qualcomm.qti.services.secureui:sui_service
+11905 system   20   0   0% S    28 1961380K  53048K  fg com.miui.whetstone
+12012 u0_a27   10 -10   0% S    55 2141236K  98168K  ta com.miui.home
+12088 u0_a121  20   0   0% S    12 1536756K  38980K  bg com.miui.core
+12137 system   20   0   0% S    35 1603976K  60712K  er com.miui.securitycenter.remote
+12408 system   20   0   0% S    30 18914284K  57040K  fg com.mi.android.globalpersonalassistant
+12434 u0_a112  20   0   0% S    12 1532836K  33200K  er com.android.smspush
+12455 system   20   0   0% S    35 1574260K  58436K  er com.miui.powerkeeper
+12820 u0_a2    20   0   0% S    19 1543416K  50872K  er com.lbe.security.miui
+12984 clat     20   0   0% S     1  49944K  42868K  fg clatd-rmnet_data6
+15086 system   20   0   0% S    16 1537148K  35088K  er com.miui.wmsvc
+17111 u0_a15   16  -4   0% S   128 27520964K 291376K  er com.google.android.gms
+19772 root     20   0   0% S     1      0K      0K  fg kworker/1:0
+20955 root     20   0   0% S     1      0K      0K  fg kworker/2:4
+21533 root     RT   0   0% D     1      0K      0K  fg mdss_fb0
+26958 root     20   0   0% S     1      0K      0K  fg kworker/7:2
+29053 root     20   0   0% S     1      0K      0K  fg kworker/u16:6
+29964 root     17  -3   0% S     1      0K      0K  fg VosWDThread
+29966 root     18  -2   0% S     1      0K      0K  fg VosMCThread
+29967 root     19  -1   0% S     1      0K      0K  fg VosTXThread
+29968 root     19  -1   0% S     1      0K      0K  fg VosRXThread
+29970 root     18  -2   0% S     1      0K      0K  fg wlan_logging_th
+29974 wifi     20   0   0% S    10  26532K   2796K  fg /system/bin/wpa_supplicant
+31145 system   20   0   0% S    13 1536064K  39324K  bg org.simalliance.openmobileapi.service:remote
+31203 root     20   0   0% S     1      0K      0K  fg kworker/3:2
+31251 u0_a106  20   0   0% S    17 1537968K  35960K  bg com.qualcomm.qti.StatsPollManager
+31575 u0_a0    20   0   0% S    19 1550896K  54236K  bg android.process.acore
+31710 u0_a12   20   0   0% S    27 1554816K  54324K  bg android.process.media
+32052 u0_a46   20   0   0% S    85 1831104K 161004K  bg com.android.vending
+32159 u0_a46   20   0   0% S    49 1755340K 127568K  bg com.android.vending:background
+  289 root      0 -20   0% S     1      0K      0K  fg msm_vidc_worker
+
+
+========== PROCESS LIST ==========
+USER      PID   PPID  VSIZE  RSS   WCHAN              PC  NAME
+root      1     0     15052  1140  SyS_epoll_ 0000000000 S /init
+root      2     0     0      0       kthreadd 0000000000 S kthreadd
+root      3     2     0      0     smpboot_th 0000000000 S ksoftirqd/0
+root      5     2     0      0     worker_thr 0000000000 S kworker/0:0H
+root      6     2     0      0     msm_mpm_wo 0000000000 D kworker/u16:0
+root      7     2     0      0     rcu_gp_kth 0000000000 S rcu_preempt
+root      8     2     0      0     rcu_gp_kth 0000000000 S rcu_sched
+root      9     2     0      0     rcu_gp_kth 0000000000 S rcu_bh
+root      10    2     0      0     nocb_leade 0000000000 S rcuop/0
+root      11    2     0      0     nocb_leade 0000000000 S rcuos/0
+root      12    2     0      0     nocb_leade 0000000000 S rcuob/0
+root      13    2     0      0     smpboot_th 0000000000 S rcuc/0
+root      14    2     0      0     rcu_boost_ 0000000000 S rcub/0
+root      15    2     0      0     smpboot_th 0000000000 S migration/0
+root      16    2     0      0     smpboot_th 0000000000 S migration/1
+root      17    2     0      0     smpboot_th 0000000000 S rcuc/1
+root      18    2     0      0     smpboot_th 0000000000 S ksoftirqd/1
+root      20    2     0      0     worker_thr 0000000000 S kworker/1:0H
+root      21    2     0      0     rcu_nocb_k 0000000000 S rcuop/1
+root      22    2     0      0     rcu_nocb_k 0000000000 S rcuos/1
+root      23    2     0      0     rcu_nocb_k 0000000000 S rcuob/1
+root      24    2     0      0     __kthread_ 0000000000 R migration/2
+root      25    2     0      0     __kthread_ 0000000000 R rcuc/2
+root      26    2     0      0     __kthread_ 0000000000 R ksoftirqd/2
+root      28    2     0      0     worker_thr 0000000000 S kworker/2:0H
+root      29    2     0      0     nocb_leade 0000000000 S rcuop/2
+root      30    2     0      0     nocb_leade 0000000000 S rcuos/2
+root      31    2     0      0     nocb_leade 0000000000 S rcuob/2
+root      32    2     0      0     __kthread_ 0000000000 R migration/3
+root      33    2     0      0     __kthread_ 0000000000 R rcuc/3
+root      34    2     0      0     __kthread_ 0000000000 R ksoftirqd/3
+root      36    2     0      0     worker_thr 0000000000 S kworker/3:0H
+root      37    2     0      0     rcu_nocb_k 0000000000 S rcuop/3
+root      38    2     0      0     rcu_nocb_k 0000000000 S rcuos/3
+root      39    2     0      0     rcu_nocb_k 0000000000 S rcuob/3
+root      40    2     0      0     smpboot_th 0000000000 S migration/4
+root      41    2     0      0     smpboot_th 0000000000 S rcuc/4
+root      42    2     0      0     smpboot_th 0000000000 S ksoftirqd/4
+root      44    2     0      0     worker_thr 0000000000 S kworker/4:0H
+root      45    2     0      0     nocb_leade 0000000000 S rcuop/4
+root      46    2     0      0     nocb_leade 0000000000 S rcuos/4
+root      47    2     0      0     nocb_leade 0000000000 S rcuob/4
+root      48    2     0      0     smpboot_th 0000000000 S migration/5
+root      49    2     0      0     smpboot_th 0000000000 S rcuc/5
+root      50    2     0      0     smpboot_th 0000000000 S ksoftirqd/5
+root      52    2     0      0     worker_thr 0000000000 S kworker/5:0H
+root      53    2     0      0     rcu_nocb_k 0000000000 S rcuop/5
+root      54    2     0      0     rcu_nocb_k 0000000000 S rcuos/5
+root      55    2     0      0     rcu_nocb_k 0000000000 S rcuob/5
+root      56    2     0      0     smpboot_th 0000000000 S migration/6
+root      57    2     0      0     smpboot_th 0000000000 S rcuc/6
+root      58    2     0      0     smpboot_th 0000000000 S ksoftirqd/6
+root      60    2     0      0     worker_thr 0000000000 S kworker/6:0H
+root      61    2     0      0     nocb_leade 0000000000 S rcuop/6
+root      62    2     0      0     nocb_leade 0000000000 S rcuos/6
+root      63    2     0      0     nocb_leade 0000000000 S rcuob/6
+root      64    2     0      0     smpboot_th 0000000000 S migration/7
+root      65    2     0      0     smpboot_th 0000000000 S rcuc/7
+root      66    2     0      0     smpboot_th 0000000000 S ksoftirqd/7
+root      68    2     0      0     worker_thr 0000000000 S kworker/7:0H
+root      69    2     0      0     rcu_nocb_k 0000000000 S rcuop/7
+root      70    2     0      0     rcu_nocb_k 0000000000 S rcuos/7
+root      71    2     0      0     rcu_nocb_k 0000000000 S rcuob/7
+root      72    2     0      0     rescuer_th 0000000000 S khelper
+root      73    2     0      0     rescuer_th 0000000000 S netns
+root      74    2     0      0     rescuer_th 0000000000 S perf
+root      75    2     0      0     rescuer_th 0000000000 S smd_channel_clo
+root      76    2     0      0     kthread_wo 0000000000 S dsps_smd_trans_
+root      77    2     0      0     kthread_wo 0000000000 S lpass_smd_trans
+root      78    2     0      0     kthread_wo 0000000000 S mpss_smd_trans_
+root      79    2     0      0     kthread_wo 0000000000 S wcnss_smd_trans
+root      80    2     0      0     kthread_wo 0000000000 S rpm_smd_trans_g
+root      81    2     0      0     rescuer_th 0000000000 S smsm_cb_wq
+root      84    2     0      0     watchdog_k 0000000000 S msm_watchdog
+root      85    2     0      0     irq_thread 0000000000 S irq/268-cpr
+root      86    2     0      0     rescuer_th 0000000000 S deferwq
+root      88    2     0      0     rescuer_th 0000000000 S mpm
+root      101   2     0      0     rescuer_th 0000000000 S writeback
+root      102   2     0      0     rescuer_th 0000000000 S crypto
+root      103   2     0      0     rescuer_th 0000000000 S bioset
+root      104   2     0      0     rescuer_th 0000000000 S kblockd
+root      105   2     0      0     rescuer_th 0000000000 S edac-poller
+root      106   2     0      0     ion_heap_d 0000000000 S system
+root      107   2     0      0     rescuer_th 0000000000 S ipa_power_mgmt
+root      108   2     0      0     rescuer_th 0000000000 S sps_ipa_power_m
+root      109   2     0      0     worker_thr 0000000000 S kworker/u17:0
+root      110   2     0      0     rescuer_th 0000000000 S ipawq14
+root      111   2     0      0     rescuer_th 0000000000 S iparepwq14
+root      112   2     0      0     worker_thr 0000000000 S kworker/u17:1
+root      113   2     0      0     rescuer_th 0000000000 S ipawq47
+root      114   2     0      0     rescuer_th 0000000000 S iparepwq47
+root      115   2     0      0     rescuer_th 0000000000 S ipawq13
+root      116   2     0      0     rescuer_th 0000000000 S iparepwq13
+root      117   2     0      0     rescuer_th 0000000000 S ipa_rm_wq
+root      118   2     0      0     rescuer_th 0000000000 S ipa_interrupt_w
+root      119   2     0      0     rescuer_th 0000000000 S ipa_holb_wq
+root      120   2     0      0     irq_thread 0000000000 S irq/147-msm_iom
+root      121   2     0      0     irq_thread 0000000000 S irq/283-msm_iom
+root      122   2     0      0     irq_thread 0000000000 S irq/284-msm_iom
+root      123   2     0      0     irq_thread 0000000000 S irq/285-msm_iom
+root      124   2     0      0     irq_thread 0000000000 S irq/286-msm_iom
+root      125   2     0      0     irq_thread 0000000000 S irq/287-msm_iom
+root      126   2     0      0     irq_thread 0000000000 S irq/288-msm_iom
+root      127   2     0      0     irq_thread 0000000000 S irq/289-msm_iom
+root      128   2     0      0     irq_thread 0000000000 S irq/290-msm_iom
+root      129   2     0      0     irq_thread 0000000000 S irq/291-msm_iom
+root      130   2     0      0     irq_thread 0000000000 S irq/292-msm_iom
+root      131   2     0      0     irq_thread 0000000000 S irq/293-msm_iom
+root      132   2     0      0     irq_thread 0000000000 S irq/294-msm_iom
+root      133   2     0      0     irq_thread 0000000000 S irq/295-msm_iom
+root      134   2     0      0     irq_thread 0000000000 S irq/296-msm_iom
+root      135   2     0      0     irq_thread 0000000000 S irq/297-msm_iom
+root      136   2     0      0     irq_thread 0000000000 S irq/298-msm_iom
+root      137   2     0      0     irq_thread 0000000000 S irq/299-msm_iom
+root      138   2     0      0     irq_thread 0000000000 S irq/300-msm_iom
+root      139   2     0      0     irq_thread 0000000000 S irq/301-msm_iom
+root      140   2     0      0     irq_thread 0000000000 S irq/302-msm_iom
+root      141   2     0      0     irq_thread 0000000000 S irq/303-msm_iom
+root      142   2     0      0     irq_thread 0000000000 S irq/142-arm-smm
+root      143   2     0      0     rescuer_th 0000000000 S devfreq_wq
+root      144   2     0      0     rescuer_th 0000000000 S governor_msm_ad
+root      146   2     0      0     rescuer_th 0000000000 S cfg80211
+root      147   2     0      0     irq_thread 0000000000 S irq/261-bcl_vba
+root      148   2     0      0     irq_thread 0000000000 S irq/260-bcl_iba
+root      149   2     0      0      mp_thread 0000000000 S rtmm_pool
+root      150   2     0      0     mem_reclai 0000000000 S rtmm_reclaim
+root      173   2     0      0     rescuer_th 0000000000 S power_off_alarm
+root      174   2     0      0         kswapd 0000000000 S kswapd0
+root      175   2     0      0     fsnotify_m 0000000000 S fsnotify_mark
+root      176   2     0      0     ecryptfs_t 0000000000 S ecryptfs-kthrea
+root      177   2     0      0     rescuer_th 0000000000 S cifsiod
+root      199   2     0      0     rescuer_th 0000000000 S rot_workq_0
+root      200   2     0      0     dsi_event_ 0000000000 D mdss_dsi_event
+root      201   2     0      0     rescuer_th 0000000000 S mdss_dsi_dba
+root      202   2     0      0     rescuer_th 0000000000 S glink_ssr_wq
+root      203   2     0      0     rescuer_th 0000000000 S glink_lbsrv
+root      204   2     0      0     rescuer_th 0000000000 S apr_driver
+root      205   2     0      0     rescuer_th 0000000000 S mem_share_svc
+root      206   2     0      0     rescuer_th 0000000000 S qmi_hndl0000000
+root      207   2     0      0     rescuer_th 0000000000 S msm_ipc_router
+root      208   2     0      0     add_hwgene 0000000000 S hwrng
+root      210   2     0      0     rescuer_th 0000000000 S diag_real_time_
+root      211   2     0      0     rescuer_th 0000000000 S diag_wq
+root      212   2     0      0     rescuer_th 0000000000 S DIAG_USB_diag
+root      213   2     0      0     rescuer_th 0000000000 S diag_cntl_wq
+root      214   2     0      0     rescuer_th 0000000000 S diag_dci_wq
+root      215   2     0      0     rescuer_th 0000000000 S DIAG_SMD_MODEM_
+root      216   2     0      0     rescuer_th 0000000000 S DIAG_SMD_MODEM_
+root      217   2     0      0     rescuer_th 0000000000 S DIAG_SMD_MODEM_
+root      218   2     0      0     rescuer_th 0000000000 S DIAG_SMD_MODEM_
+root      219   2     0      0     rescuer_th 0000000000 S DIAG_SMD_MODEM_
+root      220   2     0      0     rescuer_th 0000000000 S DIAG_SMD_LPASS_
+root      221   2     0      0     rescuer_th 0000000000 S DIAG_SMD_LPASS_
+root      222   2     0      0     rescuer_th 0000000000 S DIAG_SMD_LPASS_
+root      223   2     0      0     rescuer_th 0000000000 S DIAG_SMD_LPASS_
+root      224   2     0      0     rescuer_th 0000000000 S DIAG_SMD_LPASS_
+root      225   2     0      0     rescuer_th 0000000000 S DIAG_SMD_WCNSS_
+root      226   2     0      0     rescuer_th 0000000000 S DIAG_SMD_WCNSS_
+root      227   2     0      0     rescuer_th 0000000000 S DIAG_SMD_WCNSS_
+root      228   2     0      0     rescuer_th 0000000000 S DIAG_SMD_WCNSS_
+root      229   2     0      0     rescuer_th 0000000000 S DIAG_SMD_WCNSS_
+root      230   2     0      0     rescuer_th 0000000000 S DIAG_SMD_SENSOR
+root      231   2     0      0     rescuer_th 0000000000 S DIAG_SMD_SENSOR
+root      232   2     0      0     rescuer_th 0000000000 S DIAG_SMD_SENSOR
+root      233   2     0      0     rescuer_th 0000000000 S DIAG_SMD_SENSOR
+root      234   2     0      0     rescuer_th 0000000000 S DIAG_SMD_SENSOR
+root      235   2     0      0     rescuer_th 0000000000 S DIAG_SOCKMODEM_
+root      236   2     0      0     rescuer_th 0000000000 S DIAG_SOCKMODEM_
+root      237   2     0      0     rescuer_th 0000000000 S DIAG_SOCKMODEM_
+root      238   2     0      0     rescuer_th 0000000000 S DIAG_SOCKMODEM_
+root      239   2     0      0     rescuer_th 0000000000 S DIAG_SOCKMODEM_
+root      240   2     0      0     rescuer_th 0000000000 S DIAG_SOCKLPASS_
+root      241   2     0      0     rescuer_th 0000000000 S DIAG_SOCKLPASS_
+root      242   2     0      0     rescuer_th 0000000000 S DIAG_SOCKLPASS_
+root      243   2     0      0     rescuer_th 0000000000 S DIAG_SOCKLPASS_
+root      244   2     0      0     rescuer_th 0000000000 S DIAG_SOCKLPASS_
+root      245   2     0      0     rescuer_th 0000000000 S DIAG_SOCKWCNSS_
+root      246   2     0      0     rescuer_th 0000000000 S DIAG_SOCKWCNSS_
+root      247   2     0      0     rescuer_th 0000000000 S DIAG_SOCKWCNSS_
+root      248   2     0      0     rescuer_th 0000000000 S DIAG_SOCKWCNSS_
+root      249   2     0      0     rescuer_th 0000000000 S DIAG_SOCKWCNSS_
+root      250   2     0      0     rescuer_th 0000000000 S DIAG_SOCKSENSOR
+root      251   2     0      0     rescuer_th 0000000000 S DIAG_SOCKSENSOR
+root      252   2     0      0     rescuer_th 0000000000 S DIAG_SOCKSENSOR
+root      253   2     0      0     rescuer_th 0000000000 S DIAG_SOCKSENSOR
+root      254   2     0      0     rescuer_th 0000000000 S DIAG_SOCKSENSOR
+root      255   2     0      0     rescuer_th 0000000000 S DIAG_CNTL_SOCKE
+root      256   2     0      0     rescuer_th 0000000000 S kgsl-workqueue
+root      257   2     0      0     rescuer_th 0000000000 S kgsl-mementry
+root      258   2     0      0     rescuer_th 0000000000 S kgsl-events
+root      259   2     0      0     rescuer_th 0000000000 S kgsl_devfreq_wq
+root      260   2     0      0     rescuer_th 0000000000 S qcrypto_seq_res
+root      281   2     0      0     rescuer_th 0000000000 S usbnet
+root      282   2     0      0     rescuer_th 0000000000 S sharedmem_qmi_w
+root      283   2     0      0     rescuer_th 0000000000 S qmi_hndl0000000
+root      284   2     0      0     rescuer_th 0000000000 S k_gserial
+root      285   2     0      0     rescuer_th 0000000000 S k_ipa_usb
+root      286   2     0      0     rescuer_th 0000000000 S uether
+root      287   2     0      0     rescuer_th 0000000000 S k_gbridge
+root      288   2     0      0     irq_thread 0000000000 S irq/72-ft5x06_7
+root      289   2     0      0     rescuer_th 0000000000 S msm_vidc_worker
+root      290   2     0      0     rescuer_th 0000000000 S pm_workerq_venu
+root      291   2     0      0     rescuer_th 0000000000 S msm_cci_wq
+root      292   2     0      0     rescuer_th 0000000000 S msm_cci_wq
+root      296   2     0      0     rescuer_th 0000000000 S msm_cpp_workque
+root      298   2     0      0     irq_thread 0000000000 S irq/250-soft-co
+root      299   2     0      0     irq_thread 0000000000 S irq/251-soft-ho
+root      300   2     0      0     irq_thread 0000000000 S irq/256-batt-mi
+root      302   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      303   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      304   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      305   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      306   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      307   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      308   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      309   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      310   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      311   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      312   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      313   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      314   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      315   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      316   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      317   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      318   2     0      0     irq_thread 0000000000 S irq/158-tsens_i
+root      319   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      320   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      321   2     0      0     rescuer_th 0000000000 S dm_bufio_cache
+root      322   2     0      0     cpufreq_in 0000000000 S cfinteractive
+root      323   2     0      0     irq_thread 0000000000 S irq/183-7824900
+root      324   2     0      0     irq_thread 0000000000 S irq/182-mmc0
+root      325   2     0      0     irq_thread 0000000000 S irq/185-7864900
+root      326   2     0      0     irq_thread 0000000000 S irq/184-mmc1
+root      327   2     0      0     mmc_cmdq_t 0000000000 D mmc-cmdqd/0
+root      328   2     0      0     mmc_queue_ 0000000000 S mmcqd/0rpmb
+root      329   2     0      0     irq_thread 0000000000 S irq/74-7864900.
+root      330   2     0      0     irq_thread 0000000000 S irq/262-qpnp_wl
+root      331   2     0      0     rescuer_th 0000000000 S binder
+root      332   2     0      0     kmemsw_chk 0000000000 S kmemsw_chkd
+root      333   2     0      0     irq_thread 0000000000 S irq/263-qpnp_sc
+root      334   2     0      0     irq_thread 0000000000 S irq/151-spdm_bw
+root      336   2     0      0     rescuer_th 0000000000 S ipv6_addrconf
+root      338   2     0      0     diag_socke 0000000000 S kworker/u16:5
+root      340   2     0      0     irq_thread 0000000000 S irq/466-adsp
+root      341   2     0      0     rescuer_th 0000000000 S sysmon_wq
+root      342   2     0      0     rescuer_th 0000000000 S qmi_svc_event_w
+root      343   2     0      0     irq_thread 0000000000 S irq/498-wcnss
+root      344   2     0      0     irq_thread 0000000000 S irq/434-modem
+root      346   2     0      0     sensor_sys 0000000000 S therm_core:noti
+root      347   2     0      0     irq_thread 0000000000 S irq/212-chg-err
+root      348   2     0      0     irq_thread 0000000000 S irq/218-chg-tap
+root      349   2     0      0     irq_thread 0000000000 S irq/219-chg-tcc
+root      350   2     0      0     irq_thread 0000000000 S irq/217-chg-rec
+root      351   2     0      0     irq_thread 0000000000 S irq/216-chg-p2f
+root      352   2     0      0     irq_thread 0000000000 S irq/222-usbid-c
+root      353   2     0      0     irq_thread 0000000000 S irq/221-otg-oc
+root      354   2     0      0     irq_thread 0000000000 S irq/220-otg-fai
+root      355   2     0      0     irq_thread 0000000000 S irq/223-batt-ho
+root      356   2     0      0     irq_thread 0000000000 S irq/224-batt-wa
+root      357   2     0      0     irq_thread 0000000000 S irq/226-batt-co
+root      358   2     0      0     irq_thread 0000000000 S irq/225-batt-co
+root      359   2     0      0     irq_thread 0000000000 S irq/229-batt-mi
+root      360   2     0      0     irq_thread 0000000000 S irq/228-batt-lo
+root      361   2     0      0     irq_thread 0000000000 S irq/231-usbin-u
+root      362   2     0      0     irq_thread 0000000000 S irq/232-usbin-o
+root      363   2     0      0     irq_thread 0000000000 S irq/233-usbin-s
+root      364   2     0      0     irq_thread 0000000000 S irq/234-aicl-do
+root      365   2     0      0     irq_thread 0000000000 S irq/235-dcin-uv
+root      366   2     0      0     irq_thread 0000000000 S irq/237-power-o
+root      367   2     0      0     irq_thread 0000000000 S irq/238-temp-sh
+root      368   2     0      0     irq_thread 0000000000 S irq/239-wdog-ti
+root      369   2     0      0     try_hotplu 0000000000 S core_ctl/0
+root      370   2     0      0     try_hotplu 0000000000 S core_ctl/4
+root      383   2     0      0     rescuer_th 0000000000 S rq_stats
+root      384   2     0      0     rescuer_th 0000000000 S usb_bam_wq
+root      386   2     0      0     events_not 0000000000 S msm_perf:events
+root      387   2     0      0     rescuer_th 0000000000 S FILE_FREE
+root      388   2     0      0     rescuer_th 0000000000 S k_bam_data
+root      389   2     0      0     rescuer_th 0000000000 S f_mtp
+root      390   2     0      0     rescuer_th 0000000000 S ipa_A7_svc
+root      391   2     0      0     rescuer_th 0000000000 S qmi_hndl0000000
+root      392   2     0      0     rescuer_th 0000000000 S clnt_req
+root      393   2     0      0     rescuer_th 0000000000 S clnt_resp
+root      394   2     0      0     rescuer_th 0000000000 S clnt_req
+root      395   2     0      0     worker_thr 0000000000 S kworker/0:1H
+root      399   1     6152   692   poll_sched 0000000000 S /sbin/ueventd
+root      401   2     0      0     worker_thr 0000000000 S kworker/4:1H
+root      402   2     0      0     worker_thr 0000000000 S kworker/6:1H
+root      403   2     0      0     kjournald2 0000000000 S jbd2/mmcblk0p24
+root      404   2     0      0     rescuer_th 0000000000 S ext4-rsv-conver
+root      406   2     0      0     worker_thr 0000000000 S kworker/5:1H
+root      407   2     0      0     worker_thr 0000000000 S kworker/7:1H
+root      410   2     0      0     kjournald2 0000000000 S jbd2/mmcblk0p48
+root      411   2     0      0     rescuer_th 0000000000 S ext4-rsv-conver
+root      412   2     0      0     kjournald2 0000000000 S jbd2/mmcblk0p25
+root      413   2     0      0     rescuer_th 0000000000 S ext4-rsv-conver
+root      414   2     0      0     kjournald2 0000000000 S jbd2/mmcblk0p26
+root      415   2     0      0     rescuer_th 0000000000 S ext4-rsv-conver
+root      416   2     0      0     kjournald2 0000000000 S jbd2/mmcblk0p12
+root      417   2     0      0     rescuer_th 0000000000 S ext4-rsv-conver
+logd      418   1     26220  9248  sigsuspend 0000000000 S /system/bin/logd
+root      423   2     0      0     kauditd_th 0000000000 S kauditd
+root      426   1     5344   260   __skb_recv 0000000000 S /system/bin/debuggerd
+root      427   1     10164  776   __skb_recv 0000000000 S /system/bin/debuggerd64
+root      428   1     49056  1456  hrtimer_na 0000000000 S /system/bin/vold
+root      430   427   9888   4     __skb_recv 0000000000 S debuggerd64:signaller
+root      431   426   5088   4     __skb_recv 0000000000 S debuggerd:signaller
+root      439   1     18008  1840  __skb_recv 0000000000 S magiskd
+root      442   1     14580  848   futex_wait 0000000000 S /system/vendor/bin/perfd
+root      458   2     0      0     rescuer_th 0000000000 S IPCRTR
+root      459   2     0      0     rescuer_th 0000000000 S adsp_IPCRTR
+root      466   2     0      0     irq_thread 0000000000 S irq/194-mbhc sw
+root      467   2     0      0     irq_thread 0000000000 S irq/192-Button 
+root      468   2     0      0     irq_thread 0000000000 S irq/191-Button 
+root      469   2     0      0     irq_thread 0000000000 S irq/190-Elect I
+root      470   2     0      0     irq_thread 0000000000 S irq/193-Elect R
+root      471   2     0      0     irq_thread 0000000000 S irq/197-HPH_L O
+root      472   2     0      0     irq_thread 0000000000 S irq/196-HPH_R O
+root      476   2     0      0     rescuer_th 0000000000 S qmi_hndl0000000
+root      510   1     6412   416   SyS_epoll_ 0000000000 S /sbin/healthd
+nobody    513   1     14632  920   poll_sched 0000000000 S /system/bin/rmt_storage
+rfs       514   1     9032   692   poll_sched 0000000000 S /system/bin/tftp_server
+system    518   1     12520  820   binder_thr 0000000000 S /system/vendor/bin/esepmdaemon
+system    520   1     11784  832      do_wait 0000000000 S /system/bin/qseecomd
+system    521   1     16400  832   do_sigtime 0000000000 S /system/bin/pm-service
+root      523   1     8920   1048  SyS_epoll_ 0000000000 S /system/bin/lmkd
+system    524   1     9424   1076  binder_thr 0000000000 S /system/bin/servicemanager
+system    525   1     87128  9032  SyS_epoll_ 0000000000 S /system/bin/surfaceflinger
+system    532   1     13572  796   hrtimer_na 0000000000 S /system/bin/pm-proxy
+system    563   520   21800  604   sigsuspend 0000000000 S /system/bin/qseecomd
+sensors   583   1     17108  868   futex_wait 0000000000 S /system/bin/sensors.qcom
+root      618   2     0      0     irq_thread 0000000000 S irq/143-arm-smm
+system    637   1     13852  1104  binder_thr 0000000000 S /system/bin/fingerprintd
+root      641   2     0      0     rescuer_th 0000000000 S IPCRTR
+root      642   2     0      0     rescuer_th 0000000000 S modem_IPCRTR
+root      646   2     0      0     rescuer_th 0000000000 S qmi_hndl0000000
+root      655   2     0      0     rescuer_th 0000000000 S qmi_hndl0000000
+root      659   2     0      0     rescuer_th 0000000000 S kdmflush
+root      660   2     0      0     rescuer_th 0000000000 S bioset
+root      665   2     0      0     kjournald2 0000000000 S jbd2/dm-0-8
+root      666   2     0      0     rescuer_th 0000000000 S ext4-rsv-conver
+system    731   1     70836  2664  SyS_epoll_ 0000000000 S /system/bin/cnd
+system    734   1     16172  748   futex_wait 0000000000 S /system/bin/time_daemon
+root      735   1     62096  888   sigsuspend 0000000000 S /system/vendor/bin/thermal-engine
+system    736   1     11892  788   wcnss_wlan 0000000000 S /system/bin/wcnss_service
+media     738   1     9944   596   poll_sched 0000000000 S /system/bin/adsprpcd
+system    739   1     8628   828   SyS_epoll_ 0000000000 S /system/bin/hvdcp_opti
+root      741   1     1416092 30200 poll_sched 0000000000 S zygote
+system    743   1     64060  1800  binder_thr 0000000000 S /system/xbin/shelld
+root      744   1     8836   660   __skb_recv 0000000000 S /bin/otad
+root      745   1     12264  1016  binder_thr 0000000000 S /system/bin/fdpp
+root      746   1     11716  668   binder_thr 0000000000 S /system/xbin/mqsasd
+drm       751   1     21984  676   binder_thr 0000000000 S /system/bin/drmserver
+root      752   1     9804   1132  unix_strea 0000000000 S /system/bin/installd
+keystore  753   1     12876  2136  binder_thr 0000000000 S /system/bin/keystore
+mediacodec 754   1     27872  380   binder_thr 0000000000 S media.codec
+media     755   1     19868  1252  binder_thr 0000000000 S /system/bin/mediadrmserver
+mediaex   757   1     51348  1520  binder_thr 0000000000 S media.extractor
+radio     760   1     99900  4676  hrtimer_na 0000000000 S /system/bin/rild
+root      761   1     13040  888   unix_strea 0000000000 S /system/bin/dpmd
+system    762   1     12824  1028  poll_sched 0000000000 S /system/bin/cnss-daemon
+gps       763   1     9800   912   sigsuspend 0000000000 S /system/bin/loc_launcher
+system    769   1     63044  1476  binder_thr 0000000000 S /system/vendor/bin/qseeproxydaemon
+camera    770   1     153376 292   poll_sched 0000000000 S /system/bin/mm-qcamera-daemon
+system    771   1     26868  868   binder_thr 0000000000 S /system/bin/audiod
+system    772   1     22240  888   binder_thr 0000000000 S /system/vendor/bin/mdtpd
+root      773   1     63076  1724  binder_thr 0000000000 S /system/bin/mtd
+root      774   1     44756  184   binder_thr 0000000000 S /system/bin/vsimd
+root      775   1     63012  1680  binder_thr 0000000000 S /system/bin/mlipayd
+system    777   1     12536  876   binder_thr 0000000000 S /system/bin/gatekeeperd
+system    829   761   16412  1052  SyS_epoll_ 0000000000 S /system/bin/dpmd
+root      865   2     0      0     do_hotplug 0000000000 S msm_thermal:hot
+root      867   2     0      0     do_freq_mi 0000000000 S msm_thermal:fre
+root      870   2     0      0     do_thermal 0000000000 S msm_thermal:the
+nobody    872   1     8880   968   poll_sched 0000000000 S /system/bin/msm_irqbalance
+system    876   1     12940  784   poll_sched 0000000000 S /system/bin/imsqmidaemon
+root      878   2     0      0     worker_thr 0000000000 S kworker/2:1H
+system    893   1     10108  708   poll_sched 0000000000 S /system/bin/ipacm-diag
+system    894   1     26636  948   poll_sched 0000000000 S /system/bin/imsdatadaemon
+net_admin 903   1     14256  764   futex_wait 0000000000 S /system/bin/ipacm
+system    907   1     74420  1756  __skb_recv 0000000000 S /system/bin/ims_rtp_daemon
+system    908   1     70772  1412  binder_thr 0000000000 S /system/bin/imscmservice
+radio     916   1     90480  2536  hrtimer_na 0000000000 S /system/bin/rild
+radio     921   1     15576  776   poll_sched 0000000000 S /system/vendor/bin/qti
+radio     927   1     58944  1148  __skb_recv 0000000000 S /system/bin/netmgrd
+root      945   2     0      0     rescuer_th 0000000000 S IPCRTR
+root      964   2     0      0     rescuer_th 0000000000 S wcnss_IPCRTR
+gps       1265  763   17048  1248  futex_wait 0000000000 S lowi-server
+gps       1266  763   30012  896   poll_sched 0000000000 S slim_daemon
+root      1405  2     0      0     rescuer_th 0000000000 S ipawq48
+root      1406  2     0      0     rescuer_th 0000000000 S iparepwq48
+root      1615  2     0      0     worker_thr 0000000000 S kworker/3:1H
+root      1628  2     0      0     worker_thr 0000000000 S kworker/1:1H
+shell     1773  1     16640  664   poll_sched 0000000000 S /sbin/adbd
+root      1787  2     0      0     irq_thread 0000000000 S irq/16-soc:fpc1
+u0_a113   2228  10540 2069340 99368 SyS_epoll_ 0000000000 S com.google.android.apps.photos
+root      2342  2     0      0     worker_thr 0000000000 S kworker/0:2
+root      2346  2     0      0     worker_thr 0000000000 S kworker/5:0
+system    2427  1     28132  1348  binder_thr 0000000000 S /system/bin/mcd
+root      2456  2     0      0     irq_thread 0000000000 S irq/165-408000.
+system    2531  10540 1601900 52276 SyS_epoll_ 0000000000 S com.android.settings
+system    2552  10540 1602972 53376 SyS_epoll_ 0000000000 S com.android.settings:remote
+root      2624  2     0      0     worker_thr 0000000000 S kworker/u16:2
+root      2646  2     0      0     worker_thr 0000000000 S kworker/4:1
+u0_a110   2695  10540 2175020 151000 SyS_epoll_ 0000000000 S com.google.android.apps.maps
+u0_a47    2765  10540 2230968 163832 SyS_epoll_ 0000000000 S com.google.android.googlequicksearchbox:search
+root      2879  2     0      0     worker_thr 0000000000 S kworker/6:1
+radio     2947  10540 1534948 36576 SyS_epoll_ 0000000000 S com.miui.vsimcore
+system    3211  10540 1534156 39784 SyS_epoll_ 0000000000 S com.android.keychain
+root      3267  2     0      0     worker_thr 0000000000 S kworker/0:0
+root      3853  2     0      0     worker_thr 0000000000 S kworker/1:2
+root      3854  2     0      0     worker_thr 0000000000 S kworker/3:0
+root      3871  2     0      0     worker_thr 0000000000 S kworker/2:0
+root      4512  2     0      0     worker_thr 0000000000 S kworker/5:1
+root      4517  2     0      0     worker_thr 0000000000 S kworker/7:0
+root      4525  2     0      0     worker_thr 0000000000 S kworker/6:2
+root      4550  2     0      0     worker_thr 0000000000 S kworker/4:2
+u0_a77    4876  10540 1844616 124464 SyS_epoll_ 0000000000 S com.google.android.apps.docs
+root      4896  2     0      0     worker_thr 0000000000 S kworker/7:1
+u0_a15    4943  10540 1539984 43520 SyS_epoll_ 0000000000 S com.google.process.gapps
+u0_a10    5004  10540 1533012 37360 SyS_epoll_ 0000000000 S com.android.defcontainer
+root      5064  2     0      0     worker_thr 0000000000 S kworker/5:2
+root      5510  2     0      0     worker_thr 0000000000 S kworker/4:0
+root      5511  2     0      0     worker_thr 0000000000 S kworker/6:0
+root      5513  2     0      0     worker_thr 0000000000 S kworker/2:1
+root      5514  2     0      0     worker_thr 0000000000 S kworker/1:1
+root      5515  2     0      0     worker_thr 0000000000 S kworker/u16:3
+system    5566  10540 1537548 44372 SyS_epoll_ 0000000000 S com.android.server.telecom:ui
+u0_a21    5573  10540 1570192 79956 SyS_epoll_ 0000000000 S com.android.incallui
+system    5617  10540 1531868 35356 SyS_epoll_ 0000000000 S com.qualcomm.qti.RIDL
+root      5653  2     0      0     worker_thr 0000000000 S kworker/3:1
+root      5662  2     0      0     worker_thr 0000000000 S kworker/7:3
+root      5677  2     0      0     worker_thr 0000000000 S kworker/5:3
+root      5711  2     0      0     worker_thr 0000000000 S kworker/7:4
+root      5725  2     0      0     worker_thr 0000000000 S kworker/7:5
+root      5745  2     0      0     worker_thr 0000000000 S kworker/6:3
+root      5783  2     0      0     worker_thr 0000000000 S kworker/u16:7
+u0_a5     5831  10540 1534052 42284 SyS_epoll_ 0000000000 S com.android.cellbroadcastreceiver
+root      5890  2     0      0     worker_thr 0000000000 S kworker/7:6
+root      5931  2     0      0     worker_thr 0000000000 S kworker/6:4
+root      5932  2     0      0     worker_thr 0000000000 S kworker/6:5
+root      5993  2     0      0     worker_thr 0000000000 S kworker/7:7
+root      6049  2     0      0     worker_thr 0000000000 S kworker/4:3
+root      6201  2     0      0     worker_thr 0000000000 S kworker/4:4
+root      6202  2     0      0     worker_thr 0000000000 S kworker/4:5
+root      6277  2     0      0     worker_thr 0000000000 S kworker/5:4
+root      6292  2     0      0     worker_thr 0000000000 S kworker/5:5
+shell     6461  1773  9104   1656           0 7fa77080c0 R ps
+root      10540 1     1852504 51068 poll_sched 0000000000 S zygote64
+audioserver 10541 1     82236  8700  binder_thr 0000000000 S /system/bin/audioserver
+cameraserver 10542 1     212740 720   binder_thr 0000000000 S /system/bin/cameraserver
+root      10543 1     37424  2344  binder_thr 0000000000 S /system/bin/netd
+system    10545 1     63312  1496  poll_sched 0000000000 S /system/vendor/bin/mm-pp-dpps
+media     10546 1     51340  1488  binder_thr 0000000000 S /system/bin/mediaserver
+system    10768 10540 2367228 343168 SyS_epoll_ 0000000000 S system_server
+u0_a90    11024 10540 1693352 90736 SyS_epoll_ 0000000000 S com.google.android.inputmethod.latin
+system    11031 10540 2129496 121164 SyS_epoll_ 0000000000 S com.android.systemui
+media_rw  11145 428   0      0        do_exit 0000000000 Z sdcard
+system    11316 10540 1554264 43724 SyS_epoll_ 0000000000 S .dataservices
+radio     11322 10540 1637612 81504 SyS_epoll_ 0000000000 S com.android.phone
+radio     11459 10540 1536444 41528 SyS_epoll_ 0000000000 S com.qualcomm.qcrilmsgtunnel
+u0_a16    11689 10540 1533200 37588 SyS_epoll_ 0000000000 S com.google.android.ext.services
+u0_a115   11763 10540 1619936 57852 SyS_epoll_ 0000000000 S com.xiaomi.xmsf
+u0_a47    11817 10540 2175096 47028 SyS_epoll_ 0000000000 S com.google.android.googlequicksearchbox:interactor
+system    11826 10540 1547796 53948 SyS_epoll_ 0000000000 S com.miui.daemon
+system    11848 10540 1531860 33476 SyS_epoll_ 0000000000 S com.fingerprints.serviceext
+system    11870 10540 1531664 32808 SyS_epoll_ 0000000000 S com.mi.AutoTest
+system    11878 10540 1532912 33068 SyS_epoll_ 0000000000 S com.quicinc.wbcserviceapp
+system    11896 10540 1534316 36004 SyS_epoll_ 0000000000 S com.qualcomm.qti.services.secureui:sui_service
+system    11905 10540 1961380 53048 SyS_epoll_ 0000000000 S com.miui.whetstone
+u0_a27    12012 10540 2141236 98168 SyS_epoll_ 0000000000 S com.miui.home
+u0_a121   12088 10540 1536756 38980 SyS_epoll_ 0000000000 S com.miui.core
+system    12137 10540 1603976 60712 SyS_epoll_ 0000000000 S com.miui.securitycenter.remote
+system    12408 10540 2137068 57040 SyS_epoll_ 0000000000 S com.mi.android.globalpersonalassistant
+u0_a112   12434 10540 1532836 33200 SyS_epoll_ 0000000000 S com.android.smspush
+system    12455 10540 1574260 58436 SyS_epoll_ 0000000000 S com.miui.powerkeeper
+u0_a2     12820 10540 1543416 50872 SyS_epoll_ 0000000000 S com.lbe.security.miui
+clat      12984 10543 49944  42868 hrtimer_na 0000000000 S clatd-rmnet_data6
+system    15086 10540 1537148 35088 SyS_epoll_ 0000000000 S com.miui.wmsvc
+u0_a15    17111 10540 2355140 291280 SyS_epoll_ 0000000000 S com.google.android.gms
+root      19772 2     0      0     worker_thr 0000000000 S kworker/1:0
+root      20955 2     0      0     worker_thr 0000000000 S kworker/2:4
+root      21533 2     0      0     __mdss_fb_ 0000000000 D mdss_fb0
+root      26958 2     0      0     worker_thr 0000000000 S kworker/7:2
+root      29053 2     0      0     worker_thr 0000000000 S kworker/u16:6
+root      29964 2     0      0     VosWDThrea 0000000000 S VosWDThread
+root      29966 2     0      0     VosMCThrea 0000000000 S VosMCThread
+root      29967 2     0      0     VosTXThrea 0000000000 S VosTXThread
+root      29968 2     0      0     VosRXThrea 0000000000 S VosRXThread
+root      29970 2     0      0     wlan_loggi 0000000000 S wlan_logging_th
+wifi      29974 1     26532  2796  poll_sched 0000000000 S /system/bin/wpa_supplicant
+system    31145 10540 1536064 39324 SyS_epoll_ 0000000000 S org.simalliance.openmobileapi.service:remote
+root      31203 2     0      0     worker_thr 0000000000 S kworker/3:2
+u0_a106   31251 10540 1537968 35960 SyS_epoll_ 0000000000 S com.qualcomm.qti.StatsPollManager
+u0_a0     31575 10540 1550896 54236 SyS_epoll_ 0000000000 S android.process.acore
+u0_a12    31710 10540 1554816 54324 SyS_epoll_ 0000000000 S android.process.media
+u0_a46    32052 10540 1831104 161004 SyS_epoll_ 0000000000 S com.android.vending
+u0_a46    32159 10540 1755340 127568 SyS_epoll_ 0000000000 S com.android.vending:background
+
+
+========== RAM SUMMARY ==========
+MemTotal:        2900924 kB
+MemFree:           94124 kB
+MemAvailable:    1281080 kB
+Buffers:           68804 kB
+Cached:          1296044 kB
+SwapCached:        46504 kB
+Active:          1042588 kB
+Inactive:         964112 kB
+Active(anon):     528428 kB
+Inactive(anon):   297900 kB
+Active(file):     514160 kB
+Inactive(file):   666212 kB
+Unevictable:      176260 kB
+Mlocked:          176260 kB
+SwapTotal:       1048572 kB
+SwapFree:         749960 kB
+Dirty:                12 kB
+Writeback:             0 kB
+AnonPages:        808544 kB
+Mapped:           665264 kB
+Shmem:              8472 kB
+Slab:             182116 kB
+SReclaimable:      62828 kB
+SUnreclaim:       119288 kB
+KernelStack:       38432 kB
+PageTables:        40696 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     2499032 kB
+Committed_AS:   60318100 kB
+VmallocTotal:   258998208 kB
+VmallocUsed:      191700 kB
+VmallocChunk:   258691780 kB
+Applications Memory Usage (in Kilobytes):
+Uptime: 8852364 Realtime: 13667622
+
+Total PSS by process:
+    230,520K: com.google.android.gms (pid 17111)
+    218,460K: system (pid 10768)
+    114,398K: com.google.android.googlequicksearchbox:search (pid 2765)
+    100,811K: com.google.android.apps.maps (pid 2695)
+     99,062K: com.android.vending (pid 32052)
+     80,891K: com.android.systemui (pid 11031 / activities)
+     70,861K: com.google.android.apps.docs (pid 4876)
+     69,775K: com.miui.home (pid 12012 / activities)
+     69,071K: com.android.vending:background (pid 32159)
+     54,683K: com.google.android.apps.photos (pid 2228)
+     51,191K: com.google.android.inputmethod.latin (pid 11024)
+     41,088K: clatd-rmnet_data6 (pid 12984)
+     39,334K: com.android.phone (pid 11322)
+     36,368K: com.android.incallui (pid 5573)
+     32,274K: com.google.android.googlequicksearchbox:interactor (pid 11817)
+     31,446K: surfaceflinger (pid 525)
+     29,079K: zygote (pid 741)
+     28,657K: mm-qcamera-daemon (pid 770)
+     22,466K: com.miui.securitycenter.remote (pid 12137)
+     18,049K: com.miui.powerkeeper (pid 12455)
+     15,096K: com.mi.android.globalpersonalassistant (pid 12408)
+     14,762K: com.xiaomi.xmsf (pid 11763)
+     13,745K: com.miui.daemon (pid 11826)
+     13,176K: audioserver (pid 10541)
+     12,904K: android.process.media (pid 31710)
+     12,187K: com.lbe.security.miui (pid 12820)
+     12,133K: .dataservices (pid 11316)
+     12,105K: com.miui.whetstone (pid 11905)
+     12,020K: com.android.settings:remote (pid 2552)
+     11,464K: com.qualcomm.qcrilmsgtunnel (pid 11459)
+     11,378K: com.android.settings (pid 2531)
+     11,246K: android.process.acore (pid 31575)
+      9,401K: logd (pid 418)
+      7,195K: rild (pid 760)
+      7,071K: com.miui.core (pid 12088)
+      6,978K: zygote64 (pid 10540)
+      6,640K: com.android.server.telecom:ui (pid 5566)
+      6,584K: com.google.process.gapps (pid 4943)
+      5,798K: com.google.android.ext.services (pid 11689)
+      5,734K: com.android.cellbroadcastreceiver (pid 5831)
+      5,221K: com.android.keychain (pid 3211)
+      5,011K: org.simalliance.openmobileapi.service:remote (pid 31145)
+      4,995K: ims_rtp_daemon (pid 907)
+      4,827K: cnd (pid 731)
+      4,644K: rild (pid 916)
+      4,602K: com.miui.wmsvc (pid 15086)
+      4,489K: com.miui.vsimcore (pid 2947)
+      4,401K: imscmservice (pid 908)
+      4,142K: mm-pp-dpps (pid 10545)
+      3,976K: com.qualcomm.qti.services.secureui:sui_service (pid 11896)
+      3,966K: com.qualcomm.qti.StatsPollManager (pid 31251)
+      3,966K: shelld (pid 743)
+      3,941K: mtd (pid 773)
+      3,929K: qseeproxydaemon (pid 769)
+      3,917K: mlipayd (pid 775)
+      3,843K: com.android.smspush (pid 12434)
+      3,841K: com.android.defcontainer (pid 5004)
+      3,649K: com.quicinc.wbcserviceapp (pid 11878)
+      3,644K: com.fingerprints.serviceext (pid 11848)
+      3,607K: com.qualcomm.qti.RIDL (pid 5617)
+      3,562K: com.mi.AutoTest (pid 11870)
+      3,264K: cameraserver (pid 10542)
+      2,648K: media.extractor (pid 757)
+      2,537K: vsimd (pid 774)
+      2,211K: mediaserver (pid 10546)
+      2,126K: netmgrd (pid 927)
+      2,032K: mediadrmserver (pid 755)
+      1,949K: audiod (pid 771)
+      1,865K: netd (pid 10543)
+      1,792K: thermal-engine (pid 735)
+      1,733K: wpa_supplicant (pid 29974)
+      1,731K: slim_daemon (pid 1266)
+      1,661K: media.codec (pid 754)
+      1,636K: /init (pid 1)
+      1,555K: drmserver (pid 751)
+      1,442K: imsdatadaemon (pid 894)
+      1,368K: vold (pid 428)
+      1,301K: keystore (pid 753)
+      1,289K: mcd (pid 2427)
+      1,158K: fingerprintd (pid 637)
+      1,113K: lowi-server (pid 1265)
+      1,082K: mdtpd (pid 772)
+      1,046K: dumpsys (pid 6465)
+      1,028K: magiskd (pid 439)
+      1,002K: otad (pid 744)
+        985K: cnss-daemon (pid 762)
+        887K: time_daemon (pid 734)
+        873K: qti (pid 921)
+        869K: installd (pid 752)
+        865K: adsprpcd (pid 738)
+        865K: ipacm (pid 903)
+        859K: dpmd (pid 829)
+        850K: ueventd (pid 399)
+        821K: wcnss_service (pid 736)
+        817K: imsqmidaemon (pid 876)
+        815K: sensors.qcom (pid 583)
+        797K: adbd (pid 1773)
+        790K: qseecomd (pid 563)
+        787K: pm-service (pid 521)
+        746K: gatekeeperd (pid 777)
+        734K: lmkd (pid 523)
+        658K: servicemanager (pid 524)
+        624K: perfd (pid 442)
+        605K: pm-proxy (pid 532)
+        596K: loc_launcher (pid 763)
+        569K: esepmdaemon (pid 518)
+        569K: fdpp (pid 745)
+        546K: mqsasd (pid 746)
+        540K: qseecomd (pid 520)
+        535K: rmt_storage (pid 513)
+        522K: msm_irqbalance (pid 872)
+        518K: dpmd (pid 761)
+        509K: tftp_server (pid 514)
+        485K: ipacm-diag (pid 893)
+        464K: hvdcp_opti (pid 739)
+        448K: healthd (pid 510)
+        397K: debuggerd64 (pid 427)
+        318K: debuggerd64:signaller (pid 430)
+        293K: debuggerd (pid 426)
+        255K: debuggerd:signaller (pid 431)
+
+Total PSS by OOM adjustment:
+    269,162K: Native
+         41,088K: clatd-rmnet_data6 (pid 12984)
+         31,446K: surfaceflinger (pid 525)
+         29,079K: zygote (pid 741)
+         28,657K: mm-qcamera-daemon (pid 770)
+         13,176K: audioserver (pid 10541)
+          9,401K: logd (pid 418)
+          7,195K: rild (pid 760)
+          6,978K: zygote64 (pid 10540)
+          4,995K: ims_rtp_daemon (pid 907)
+          4,827K: cnd (pid 731)
+          4,644K: rild (pid 916)
+          4,401K: imscmservice (pid 908)
+          4,142K: mm-pp-dpps (pid 10545)
+          3,966K: shelld (pid 743)
+          3,941K: mtd (pid 773)
+          3,929K: qseeproxydaemon (pid 769)
+          3,917K: mlipayd (pid 775)
+          3,264K: cameraserver (pid 10542)
+          2,648K: media.extractor (pid 757)
+          2,537K: vsimd (pid 774)
+          2,211K: mediaserver (pid 10546)
+          2,126K: netmgrd (pid 927)
+          2,032K: mediadrmserver (pid 755)
+          1,949K: audiod (pid 771)
+          1,865K: netd (pid 10543)
+          1,792K: thermal-engine (pid 735)
+          1,733K: wpa_supplicant (pid 29974)
+          1,731K: slim_daemon (pid 1266)
+          1,661K: media.codec (pid 754)
+          1,636K: /init (pid 1)
+          1,555K: drmserver (pid 751)
+          1,442K: imsdatadaemon (pid 894)
+          1,368K: vold (pid 428)
+          1,301K: keystore (pid 753)
+          1,289K: mcd (pid 2427)
+          1,158K: fingerprintd (pid 637)
+          1,113K: lowi-server (pid 1265)
+          1,082K: mdtpd (pid 772)
+          1,046K: dumpsys (pid 6465)
+          1,028K: magiskd (pid 439)
+          1,002K: otad (pid 744)
+            985K: cnss-daemon (pid 762)
+            887K: time_daemon (pid 734)
+            873K: qti (pid 921)
+            869K: installd (pid 752)
+            865K: adsprpcd (pid 738)
+            865K: ipacm (pid 903)
+            859K: dpmd (pid 829)
+            850K: ueventd (pid 399)
+            821K: wcnss_service (pid 736)
+            817K: imsqmidaemon (pid 876)
+            815K: sensors.qcom (pid 583)
+            797K: adbd (pid 1773)
+            790K: qseecomd (pid 563)
+            787K: pm-service (pid 521)
+            746K: gatekeeperd (pid 777)
+            734K: lmkd (pid 523)
+            658K: servicemanager (pid 524)
+            624K: perfd (pid 442)
+            605K: pm-proxy (pid 532)
+            596K: loc_launcher (pid 763)
+            569K: esepmdaemon (pid 518)
+            569K: fdpp (pid 745)
+            546K: mqsasd (pid 746)
+            540K: qseecomd (pid 520)
+            535K: rmt_storage (pid 513)
+            522K: msm_irqbalance (pid 872)
+            518K: dpmd (pid 761)
+            509K: tftp_server (pid 514)
+            485K: ipacm-diag (pid 893)
+            464K: hvdcp_opti (pid 739)
+            448K: healthd (pid 510)
+            397K: debuggerd64 (pid 427)
+            318K: debuggerd64:signaller (pid 430)
+            293K: debuggerd (pid 426)
+            255K: debuggerd:signaller (pid 431)
+    406,261K: Persistent
+        218,460K: system (pid 10768)
+         80,891K: com.android.systemui (pid 11031 / activities)
+         39,334K: com.android.phone (pid 11322)
+         14,762K: com.xiaomi.xmsf (pid 11763)
+         13,745K: com.miui.daemon (pid 11826)
+         12,133K: .dataservices (pid 11316)
+         12,105K: com.miui.whetstone (pid 11905)
+          3,976K: com.qualcomm.qti.services.secureui:sui_service (pid 11896)
+          3,649K: com.quicinc.wbcserviceapp (pid 11878)
+          3,644K: com.fingerprints.serviceext (pid 11848)
+          3,562K: com.mi.AutoTest (pid 11870)
+    125,386K: Foreground
+         69,775K: com.miui.home (pid 12012 / activities)
+         22,466K: com.miui.securitycenter.remote (pid 12137)
+         18,049K: com.miui.powerkeeper (pid 12455)
+         15,096K: com.mi.android.globalpersonalassistant (pid 12408)
+    339,692K: Visible
+        230,520K: com.google.android.gms (pid 17111)
+         51,191K: com.google.android.inputmethod.latin (pid 11024)
+         32,274K: com.google.android.googlequicksearchbox:interactor (pid 11817)
+         11,464K: com.qualcomm.qcrilmsgtunnel (pid 11459)
+          5,798K: com.google.android.ext.services (pid 11689)
+          4,602K: com.miui.wmsvc (pid 15086)
+          3,843K: com.android.smspush (pid 12434)
+     12,187K: Perceptible
+         12,187K: com.lbe.security.miui (pid 12820)
+    139,322K: A Services
+        114,398K: com.google.android.googlequicksearchbox:search (pid 2765)
+         12,904K: android.process.media (pid 31710)
+         12,020K: com.android.settings:remote (pid 2552)
+     16,048K: B Services
+          7,071K: com.miui.core (pid 12088)
+          5,011K: org.simalliance.openmobileapi.service:remote (pid 31145)
+          3,966K: com.qualcomm.qti.StatsPollManager (pid 31251)
+    489,596K: Cached
+        100,811K: com.google.android.apps.maps (pid 2695)
+         99,062K: com.android.vending (pid 32052)
+         70,861K: com.google.android.apps.docs (pid 4876)
+         69,071K: com.android.vending:background (pid 32159)
+         54,683K: com.google.android.apps.photos (pid 2228)
+         36,368K: com.android.incallui (pid 5573)
+         11,378K: com.android.settings (pid 2531)
+         11,246K: android.process.acore (pid 31575)
+          6,640K: com.android.server.telecom:ui (pid 5566)
+          6,584K: com.google.process.gapps (pid 4943)
+          5,734K: com.android.cellbroadcastreceiver (pid 5831)
+          5,221K: com.android.keychain (pid 3211)
+          4,489K: com.miui.vsimcore (pid 2947)
+          3,841K: com.android.defcontainer (pid 5004)
+          3,607K: com.qualcomm.qti.RIDL (pid 5617)
+
+Total PSS by category:
+    325,318K: .dex mmap
+    282,206K: Dalvik
+    180,939K: Native
+    146,385K: .oat mmap
+    124,686K: .art mmap
+    102,060K: Unknown
+     85,127K: Dalvik Other
+     75,308K: .apk mmap
+     48,389K: .so mmap
+     48,347K: Other mmap
+     34,376K: GL mtrack
+     33,296K: EGL mtrack
+     25,674K: Gfx dev
+     23,648K: Stack
+      4,760K: Ashmem
+      2,023K: Other dev
+        635K: .ttf mmap
+        212K: .jar mmap
+         72K: Cursor
+          0K: Other mtrack
+
+Total RAM: 2,900,924K (status normal)
+ Free RAM: 2,033,788K (  489,596K cached pss + 1,427,700K cached kernel +    22,680K cached ion +    93,812K free)
+ Used RAM: 1,666,146K (1,308,058K used pss +   358,088K kernel)
+ Lost RAM:   -77,679K
+     ZRAM:    77,432K physical used for   298,612K in swap (1,048,572K total swap)
+   Tuning: 192 (large 384), oom   322,560K, restore limit   107,520K (high-end-gfx)
+
+
+========== STORAGE ==========
+Filesystem                           Size  Used Avail Use% Mounted on
+/dev/block/dm-0                       24G  6.3G   18G  27% /data
+/dev/block/bootdevice/by-name/system 2.8G  2.2G  615M  79% /system/lib64/soundfx/libvisualizer.so
+/dev/block/bootdevice/by-name/cache  248M  1.2M  242M   1% /cache
+
+
+========== CPU IDLE TEST (30 SECONDS) ==========
+CPU idle: 99.50%
+CPU busy: 0.50%
